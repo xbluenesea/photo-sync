@@ -1,0 +1,5 @@
+[build]
+# mingw ld가 한국어 경로("기본 프로젝트")의 출력 파일 경로를 처리하지 못함
+# → 빌드 디렉터리를 영문 경로로 지정
+# 빌드 산출물·최종 exe 저장 위치: C:\Users\BlueNEsea\Documents\PROGRAM
+target-dir = "C:/Users/BlueNEsea/Documents/PROGRAM/photo-sync/target"
